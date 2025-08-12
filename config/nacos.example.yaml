@@ -1,0 +1,11 @@
+nacos:
+  accessKey: xxx
+  secretKey: xxx
+  endpoint: xxx
+  namespaceId: xxx
+  regionId: xxx
+  group: xxx
+  dataId: kratos-pkg-example.yaml
+  cacheDir: ./tmp/nacos/cache
+  logDir: ./tmp/nacos/log
+  logLevel: error
